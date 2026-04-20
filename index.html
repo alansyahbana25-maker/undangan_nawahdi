@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Nawahdi & Aisya</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Undangan Pernikahan Nawahdi & Aisya">
+    <meta property="og:title" content="Undangan Pernikahan Nawahdi & Aisya">
+    <meta property="og:description" content="Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami.">
+    <meta property="og:image" content="backgroud.jpeg">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Musik Background -->
+    <audio id="bg-music" loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Tombol Kontrol Musik -->
+    <button id="music-btn" class="music-btn hide">
+        <i class="fas fa-compact-disc fa-spin"></i>
+    </button>
+
+    <!-- COVER BUKA UNDANGAN -->
+    <div id="cover" class="cover-section">
+        <div class="cover-content" data-aos="zoom-in" data-aos-duration="1500">
+            <h3 class="subtitle">The Wedding Of</h3>
+            <h1 class="title">Nawahdi & Aisya</h1>
+            <p class="kepada">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+            <h2 id="guest-name" class="guest-name">Tamu Undangan</h2>
+            <p class="apology">Di Tempat</p>
+            <p class="apology-small">*Mohon maaf bila ada kesalahan penulisan nama/gelar</p>
+            <button id="open-invitation" class="btn-primary">
+                <i class="fas fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" class="hidden">
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="glass-panel text-center" data-aos="fade-up">
+                <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+                <h3 class="subtitle mt-4">Pernikahan</h3>
+                <h1 class="title-main">Nawahdi & Aisya</h1>
+                <p class="date-hero">Minggu, 20 Agustus 2026</p>
+                
+                <!-- Countdown -->
+                <div class="countdown-container mt-4">
+                    <div class="cd-box"><span id="cd-days">00</span><p>Hari</p></div>
+                    <div class="cd-box"><span id="cd-hours">00</span><p>Jam</p></div>
+                    <div class="cd-box"><span id="cd-minutes">00</span><p>Menit</p></div>
+                    <div class="cd-box"><span id="cd-seconds">00</span><p>Detik</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUPLE SECTION -->
+        <section id="couple" class="couple-section">
+            <div class="glass-panel" data-aos="fade-up">
+                <p class="text-center mb-4">Assalamu'alaikum Warahmatullahi Wabarakatuh.<br>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+                
+                <div class="couple-wrapper">
+                    <div class="person" data-aos="fade-right">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80" alt="Groom" class="profile-img">
+                        <h2 class="person-name">M. Nawahdi</h2>
+                        <p class="parent-name">Putra dari Bapak Fulan & Ibu Fulanah</p>
+                        <a href="#" class="ig-link"><i class="fab fa-instagram"></i> @nawahdi</a>
+                    </div>
+                    <div class="and" data-aos="zoom-in"><h1 class="title">&</h1></div>
+                    <div class="person" data-aos="fade-left">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80" alt="Bride" class="profile-img">
+                        <h2 class="person-name">Siti Aisya</h2>
+                        <p class="parent-name">Putri dari Bapak Budi & Ibu Wati</p>
+                        <a href="#" class="ig-link"><i class="fab fa-instagram"></i> @aisya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENT SECTION -->
+        <section id="event" class="event-section">
+            <div class="glass-panel text-center" data-aos="fade-up">
+                <h2 class="section-title">Waktu & Tempat</h2>
+                
+                <div class="event-cards">
+                    <div class="event-card" data-aos="flip-left">
+                        <i class="fas fa-ring event-icon"></i>
+                        <h3>Akad Nikah</h3>
+                        <p class="event-date">Minggu, 20 Agustus 2026</p>
+                        <p class="event-time">08.00 WIB - Selesai</p>
+                        <p class="event-location"><strong>Masjid Jamik Al Huda</strong><br>Jl. Sudirman No. 123, Kota Bahagia</p>
+                    </div>
+                    
+                    <div class="event-card" data-aos="flip-right">
+                        <i class="fas fa-glass-cheers event-icon"></i>
+                        <h3>Resepsi</h3>
+                        <p class="event-date">Minggu, 20 Agustus 2026</p>
+                        <p class="event-time">11.00 WIB - Selesai</p>
+                        <p class="event-location"><strong>Gedung Serbaguna Al Huda</strong><br>Komplek Masjid Jamik Al Huda</p>
+                    </div>
+                </div>
+
+                <div class="maps-container mt-4" data-aos="zoom-in">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.81956135000001!3d-6.194741399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTEnNDEuMSJTIDEwNsKwNDknMTAuNCJF!5e0!3m2!1sen!2sid!4v1620000000000!5m2!1sen!2sid" width="100%" height="250" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+                    <a href="https://maps.google.com" target="_blank" class="btn-primary mt-3 d-inline-block"><i class="fas fa-map-marker-alt"></i> Buka Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOVE STORY SECTION -->
+        <section id="story" class="story-section">
+            <div class="glass-panel" data-aos="fade-up">
+                <h2 class="section-title text-center">Kisah Cinta Kami</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <h3>Awal Bertemu</h3>
+                            <p class="timeline-date">Januari 2024</p>
+                            <p>Kami pertama kali bertemu di sebuah acara kampus. Saling bertukar sapa dan mulai berteman baik.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <h3>Menjalin Komitmen</h3>
+                            <p class="timeline-date">Maret 2025</p>
+                            <p>Setelah sekian lama berteman, kami memutuskan untuk lebih serius dan melibatkan keluarga.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <h3>Lamaran</h3>
+                            <p class="timeline-date">Desember 2025</p>
+                            <p>Hari bahagia dimana kedua keluarga besar bertemu untuk mengikat janji suci ke jenjang pernikahan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery" class="gallery-section">
+            <div class="glass-panel" data-aos="fade-up">
+                <h2 class="section-title text-center">Galeri Momen</h2>
+                
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&q=80" alt="Gallery 1" class="gallery-img" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&q=80" alt="Gallery 2" class="gallery-img" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=400&q=80" alt="Gallery 3" class="gallery-img" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&q=80" alt="Gallery 4" class="gallery-img" onclick="openLightbox(this)">
+                </div>
+
+                <div class="video-container mt-4">
+                    <h3 class="text-center mb-2">Video Prewedding</h3>
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/ScMzIvxBSi4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 10px;"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIGITAL GIFT SECTION -->
+        <section id="gift" class="gift-section">
+            <div class="glass-panel text-center" data-aos="fade-up">
+                <h2 class="section-title">Kado Digital</h2>
+                <p class="mb-4">Bagi keluarga dan sahabat yang ingin memberikan tanda kasih, dapat mengirimkan melalui:</p>
+                
+                <div class="bank-cards">
+                    <div class="bank-card" data-aos="zoom-in">
+                        <h4>BCA</h4>
+                        <p class="account-number" id="bca-num">1234567890</p>
+                        <p>a.n M. Nawahdi</p>
+                        <button class="btn-outline copy-btn" onclick="copyText('bca-num', this)"><i class="far fa-copy"></i> Salin No. Rek</button>
+                    </div>
+                    
+                    <div class="bank-card" data-aos="zoom-in" data-aos-delay="100">
+                        <h4>Mandiri</h4>
+                        <p class="account-number" id="mnd-num">0987654321</p>
+                        <p>a.n Siti Aisya</p>
+                        <button class="btn-outline copy-btn" onclick="copyText('mnd-num', this)"><i class="far fa-copy"></i> Salin No. Rek</button>
+                    </div>
+                </div>
+
+                <div class="address-card mt-4" data-aos="zoom-in">
+                    <h4>Kirim Kado / Alamat Rumah</h4>
+                    <p id="address-text">Jl. Kebahagiaan No. 99, Kelurahan Cinta, Kecamatan Kasih, Kota Sejahtera, 12345</p>
+                    <button class="btn-outline copy-btn" onclick="copyText('address-text', this)"><i class="far fa-copy"></i> Salin Alamat</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & GUESTBOOK SECTION -->
+        <section id="rsvp" class="rsvp-section">
+            <div class="glass-panel" data-aos="fade-up">
+                <h2 class="section-title text-center">RSVP & Ucapan</h2>
+                
+                <form id="rsvp-form" class="rsvp-form">
+                    <div class="form-group">
+                        <label>Nama Anda</label>
+                        <input type="text" id="form-name" required placeholder="Masukkan Nama">
+                    </div>
+                    <div class="form-group">
+                        <label>Kehadiran</label>
+                        <select id="form-attendance" required>
+                            <option value="Hadir">Akan Hadir</option>
+                            <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+                            <option value="Ragu-ragu">Masih Ragu-ragu</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Jumlah Tamu</label>
+                        <select id="form-guests">
+                            <option value="1">1 Orang</option>
+                            <option value="2">2 Orang</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ucapan & Doa</label>
+                        <textarea id="form-message" rows="4" required placeholder="Tuliskan doa dan ucapan..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-100">Kirim Ucapan</button>
+                </form>
+
+                <div class="guestbook mt-4">
+                    <h3 class="text-center mb-3">Daftar Ucapan</h3>
+                    <div class="messages-container" id="messages-container">
+                        <!-- Messages will be injected here via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER & SHARE -->
+        <footer class="footer">
+            <div class="glass-panel text-center">
+                <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+                <h2 class="title mt-3">Nawahdi & Aisya</h2>
+                
+                <div class="share-buttons mt-4">
+                    <p class="mb-2">Bagikan undangan ini:</p>
+                    <button class="share-btn wa" onclick="shareToWA()"><i class="fab fa-whatsapp"></i></button>
+                    <button class="share-btn fb" onclick="shareToFB()"><i class="fab fa-facebook-f"></i></button>
+                    <button class="share-btn copy" onclick="copyUrl()"><i class="fas fa-link"></i></button>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
